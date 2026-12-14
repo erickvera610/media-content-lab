@@ -1,0 +1,96 @@
+{
+  "project": "media-content-lab",
+  "date_utc": "2026-12-14",
+  "executed_at_utc": "2026-12-14T03:56:34.905127+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261214,
+  "input": {
+    "seed": 20261214,
+    "min_views": 476,
+    "mode": "model"
+  },
+  "output": {
+    "train_samples": 180,
+    "validation_samples": 60,
+    "test_samples": 60,
+    "selected_ridge": 0,
+    "model_selection": [
+      {
+        "ridge": 0,
+        "validation_mae": 0.004690164461291352
+      },
+      {
+        "ridge": 0.01,
+        "validation_mae": 0.004785045381262437
+      },
+      {
+        "ridge": 0.1,
+        "validation_mae": 0.006353286695285671
+      }
+    ],
+    "test_mae": 0.005069061491510248,
+    "baseline_mae": 0.012287678860387325,
+    "prediction": 0.05346288027773888,
+    "weights": {
+      "intercept": 0.019696035839247658,
+      "duration_scaled": -0.011313990225535782,
+      "hour_scaled": 0.016238800983323802,
+      "video": 0.02535907377617696
+    },
+    "examples": [
+      {
+        "id": 192,
+        "actual": 0.045753775364673586,
+        "predicted": 0.03621776982014959
+      },
+      {
+        "id": 138,
+        "actual": 0.04531350562635509,
+        "predicted": 0.05030422763620375
+      },
+      {
+        "id": 85,
+        "actual": 0.030576899387884406,
+        "predicted": 0.019637915590488886
+      },
+      {
+        "id": 112,
+        "actual": 0.028155760828731134,
+        "predicted": 0.020753016463886442
+      },
+      {
+        "id": 165,
+        "actual": 0.01756464726731024,
+        "predicted": 0.026199901537573046
+      },
+      {
+        "id": 266,
+        "actual": 0.04149237102843548,
+        "predicted": 0.04671999530419924
+      },
+      {
+        "id": 142,
+        "actual": 0.039092821621973944,
+        "predicted": 0.04794682993711538
+      },
+      {
+        "id": 263,
+        "actual": 0.05826033245608418,
+        "predicted": 0.050915823039967695
+      },
+      {
+        "id": 53,
+        "actual": 0.02103881578168046,
+        "predicted": 0.02366191789911588
+      },
+      {
+        "id": 139,
+        "actual": 0.024539698192543376,
+        "predicted": 0.02935970649261699
+      }
+    ],
+    "note": "Synthetic engagement labels. Pre-publication features only; tuning uses validation, test is held out. No FOX affiliation or real audience performance claim."
+  },
+  "completed": true
+}
